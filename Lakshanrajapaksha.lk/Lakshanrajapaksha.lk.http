@@ -1,0 +1,6 @@
+@Lakshanrajapaksha.lk_HostAddress = http://localhost:5234
+
+GET {{Lakshanrajapaksha.lk_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
